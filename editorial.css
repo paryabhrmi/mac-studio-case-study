@@ -363,6 +363,9 @@ h1 {
   min-width: 0;
   max-width: 720px;
   margin: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
   justify-self: end;
 }
 
