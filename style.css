@@ -50,3 +50,15 @@
 .clarity-signal-grid .evidence-figure img{height:auto;max-height:300px;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--paper)}
 .clarity-signal-grid .evidence-figure figcaption a{display:inline-block;margin-top:3px}
 @media(max-width:680px){.clarity-overview-figure{margin:14px 0}.clarity-overview-figure figcaption{font-size:9px}.clarity-signal-grid .evidence-figure img{max-height:300px}}
+
+/* Evidence-first case-study refinements */
+.hero-visual img{aspect-ratio:2.1/1;object-fit:contain;object-position:center;background:var(--paper)}
+.priority-row{grid-template-columns:1.05fr 1.25fr 1.35fr 1fr}
+.inventory-visual{display:block;width:100%;height:auto;margin:14px 0 16px;border:1px solid var(--line);background:var(--surface)}
+@media(max-width:680px){
+  .priority-row{grid-template-columns:1fr 1fr;gap:6px 12px}
+  .priority-row>*:nth-child(2)::before{content:"Observed · ";font-weight:700;color:var(--subtle)}
+  .priority-row>*:nth-child(3)::before{content:"Unknown · ";font-weight:700;color:var(--subtle)}
+  .priority-row>*:nth-child(4){grid-column:1/-1}
+  .priority-row>*:nth-child(4)::before{content:"Treatment · ";font-weight:700;color:var(--subtle)}
+}
