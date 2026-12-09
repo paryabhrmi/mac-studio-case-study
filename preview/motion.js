@@ -14,7 +14,7 @@
   const updateScrollState = () => {
     frame = 0;
 
-    const openingMotionEnabled = Boolean(sequence && !reducedMotion.matches && window.innerWidth > 760);
+    const openingMotionEnabled = Boolean(sequence && !reducedMotion.matches && window.innerWidth > 980 && window.innerHeight > 820);
     root.classList.toggle("opening-motion", openingMotionEnabled);
 
     let openingProgress = 0;
@@ -25,11 +25,14 @@
         : 0;
     }
 
-    root.style.setProperty("--hero-copy-shift", (-28 * openingProgress).toFixed(2) + "px");
-    root.style.setProperty("--hero-copy-opacity", clamp(1 - openingProgress * 1.35, 0, 1).toFixed(4));
-    root.style.setProperty("--hero-visual-shift", (-18 * openingProgress).toFixed(2) + "px");
-    root.style.setProperty("--hero-visual-scale", (1 - openingProgress * 0.055).toFixed(4));
-    root.style.setProperty("--hero-visual-opacity", clamp(1 - openingProgress * 0.7, 0.24, 1).toFixed(4));
+    root.style.setProperty("--hero-copy-shift", (-22 * openingProgress).toFixed(2) + "px");
+    root.style.setProperty("--hero-copy-opacity", clamp(1 - openingProgress * 1.5, 0, 1).toFixed(4));
+    root.style.setProperty("--hero-visual-shift", (-10 * openingProgress).toFixed(2) + "px");
+    root.style.setProperty("--hero-visual-scale", (1 - openingProgress * 0.025).toFixed(4));
+    root.style.setProperty("--hero-visual-opacity", clamp(1 - openingProgress * 0.42, 0.58, 1).toFixed(4));
+    root.style.setProperty("--product-y", (-26 * openingProgress).toFixed(2) + "px");
+    root.style.setProperty("--product-scale", (1 + openingProgress * 0.035).toFixed(4));
+    root.style.setProperty("--hero-halo-opacity", (0.72 - openingProgress * 0.22).toFixed(4));
     root.style.setProperty("--meta-opacity", clamp(1 - openingProgress * 1.65, 0, 1).toFixed(4));
     root.style.setProperty("--meta-shift", (openingProgress * 12).toFixed(2) + "px");
     root.style.setProperty("--stats-opacity", clamp((openingProgress - 0.48) * 2.05, 0, 1).toFixed(4));
