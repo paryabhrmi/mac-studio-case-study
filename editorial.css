@@ -21,7 +21,13 @@
   --max-width:1280px;
   --gutter:clamp(22px,5.2vw,84px);
   --header-height:66px;
-  --opening-progress:0;
+  --hero-copy-shift:0px;
+  --hero-copy-opacity:1;
+  --hero-visual-shift:0px;
+  --hero-visual-scale:1;
+  --hero-visual-opacity:1;
+  --stats-opacity:0;
+  --stats-shift:34px;
   --ease:cubic-bezier(.2,.7,.2,1);
   font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   color:var(--ink);
@@ -72,7 +78,7 @@ button{color:inherit}
   gap:clamp(28px,4.4vw,72px);
   background:transparent;
 }
-.hero-copy{min-width:0;max-width:690px;transform:translateY(calc(var(--opening-progress) * -28px));opacity:clamp(0,calc(1 - var(--opening-progress) * 1.35),1);will-change:transform,opacity}
+.hero-copy{min-width:0;max-width:690px;transform:translateY(var(--hero-copy-shift));opacity:var(--hero-copy-opacity);will-change:transform,opacity}
 .eyebrow,.note-label,.chapter-index,.index,.field-label{font-size:10px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
 .eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0 0 24px}
 .eyebrow-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:var(--accent)}
@@ -88,7 +94,7 @@ h1{max-width:13ch;margin:0;font-size:clamp(3.25rem,5.25vw,5.35rem);font-weight:6
 .text-link{font-size:12px;font-weight:600;text-decoration:none;color:var(--ink)}
 .text-link:hover{color:var(--accent)}
 .hero-status{margin:24px 0 0;color:var(--subtle);font-size:10px;letter-spacing:.025em;line-height:1.6}
-.hero-visual{min-width:0;margin:0;overflow:visible;background:transparent;border:0;transform:translateY(calc(var(--opening-progress) * -18px)) scale(calc(1 - var(--opening-progress) * .055));opacity:clamp(.24,calc(1 - var(--opening-progress) * .7),1);will-change:transform,opacity}
+.hero-visual{min-width:0;margin:0;overflow:visible;background:transparent;border:0;transform:translateY(var(--hero-visual-shift)) scale(var(--hero-visual-scale));opacity:var(--hero-visual-opacity);will-change:transform,opacity}
 .hero-product-gallery{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;overflow:hidden;border-radius:30px;background:radial-gradient(ellipse at 50% 43%,#fff 0%,#fafafd 48%,#e9e9ee 100%)}
 .hero-product-stage{display:grid;place-items:center;min-height:0;height:clamp(310px,49vh,540px);padding:clamp(16px,2.8vw,40px) clamp(14px,3vw,42px) 4px;overflow:hidden}
 .hero-product-stage img{display:block;width:100%;height:100%;max-height:100%;aspect-ratio:16/9;object-fit:contain;object-position:center;mix-blend-mode:multiply;transition:opacity .24s ease;filter:drop-shadow(0 22px 26px rgba(20,20,25,.07))}
@@ -116,8 +122,8 @@ h1{max-width:13ch;margin:0;font-size:clamp(3.25rem,5.25vw,5.35rem);font-weight:6
   border-top:1px solid #d0d0d6;
   border-bottom:1px solid #d0d0d6;
   background:rgba(245,245,247,.94);
-  opacity:clamp(0,calc((var(--opening-progress) - .48) * 2.05),1);
-  transform:translate(-50%,calc((1 - var(--opening-progress)) * 34px));
+  opacity:var(--stats-opacity);
+  transform:translate(-50%,var(--stats-shift));
   pointer-events:none;
   will-change:transform,opacity;
 }
