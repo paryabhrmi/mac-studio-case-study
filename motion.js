@@ -14,15 +14,21 @@
   const updateScrollState = () => {
     frame = 0;
 
+    let openingProgress = 0;
     if (sequence && !reducedMotion.matches && window.innerWidth > 760) {
       const distance = sequence.offsetHeight - window.innerHeight;
-      const progress = distance > 0
+      openingProgress = distance > 0
         ? clamp(-sequence.getBoundingClientRect().top / distance, 0, 1)
         : 0;
-      root.style.setProperty("--opening-progress", progress.toFixed(4));
-    } else {
-      root.style.setProperty("--opening-progress", "0");
     }
+
+    root.style.setProperty("--hero-copy-shift", (-28 * openingProgress).toFixed(2) + "px");
+    root.style.setProperty("--hero-copy-opacity", clamp(1 - openingProgress * 1.35, 0, 1).toFixed(4));
+    root.style.setProperty("--hero-visual-shift", (-18 * openingProgress).toFixed(2) + "px");
+    root.style.setProperty("--hero-visual-scale", (1 - openingProgress * 0.055).toFixed(4));
+    root.style.setProperty("--hero-visual-opacity", clamp(1 - openingProgress * 0.7, 0.24, 1).toFixed(4));
+    root.style.setProperty("--stats-opacity", clamp((openingProgress - 0.48) * 2.05, 0, 1).toFixed(4));
+    root.style.setProperty("--stats-shift", ((1 - openingProgress) * 34).toFixed(2) + "px");
 
     const scrollable = document.documentElement.scrollHeight - window.innerHeight;
     const readingProgress = scrollable > 0 ? clamp(window.scrollY / scrollable, 0, 1) : 0;
