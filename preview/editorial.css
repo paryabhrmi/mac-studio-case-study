@@ -1624,3 +1624,9 @@ body{line-height:1.55}
 @media(prefers-reduced-motion:reduce){
   .hero-v5 .hero-link,.hero-v5 .hero-link span{transition:none!important}
 }
+
+
+/* Hero v6 — visually remove the white studio backdrop from the product image */
+.hero-v5 .hero-product-figure img{
+  mix-blend-mode:multiply!important;
+}
