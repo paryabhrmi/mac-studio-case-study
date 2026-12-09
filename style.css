@@ -30,3 +30,23 @@
 .clarity-board-foot a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.clarity-evidence-board{padding:18px}.clarity-signal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clarity-signal-grid .evidence-figure:last-child{grid-column:1/-1;max-width:calc(50% - 6px)}}
 @media(max-width:680px){.clarity-evidence-board{padding:13px;margin:20px 0}.clarity-board-head{flex-direction:column;gap:12px}.clarity-period{align-items:flex-start}.clarity-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:13px 0}.clarity-metric{padding:11px}.clarity-metric strong{font-size:24px}.clarity-signal-grid{grid-template-columns:1fr;gap:10px}.clarity-signal-grid .evidence-figure:last-child{grid-column:auto;max-width:none}.clarity-signal-grid .evidence-figure img{height:auto;max-height:300px;object-fit:contain}.clarity-board-foot{align-items:flex-start;flex-direction:column;gap:8px}}
+
+/* Evidence visuals: preserve the case-study editorial system and source proportions. */
+.clarity-overview-figure{margin:18px 0;border:1px solid var(--line);background:#fff}
+.clarity-overview-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:var(--paper)}
+.clarity-overview-figure figcaption{display:flex;flex-direction:column;gap:4px;padding:11px 13px;border-top:1px solid var(--soft-line);font-size:10px;color:var(--muted);line-height:1.5}
+.clarity-overview-figure figcaption strong{font-size:10px;color:var(--ink)}
+.clarity-overview-figure figcaption a,.clarity-signal-grid .evidence-figure figcaption a{color:var(--accent-dark);font-weight:650;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.clarity-signal-grid .evidence-figure img{height:auto;max-height:300px;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--paper)}
+.clarity-signal-grid .evidence-figure figcaption a{display:inline-block;margin-top:3px}
+@media(max-width:680px){.clarity-overview-figure{margin:14px 0}.clarity-overview-figure figcaption{font-size:9px}.clarity-signal-grid .evidence-figure img{max-height:300px}}
+
+/* Evidence visuals: preserve the case-study editorial system and source proportions. */
+.clarity-overview-figure{margin:18px 0;border:1px solid var(--line);background:#fff}
+.clarity-overview-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:var(--paper)}
+.clarity-overview-figure figcaption{display:flex;flex-direction:column;gap:4px;padding:11px 13px;border-top:1px solid var(--soft-line);font-size:10px;color:var(--muted);line-height:1.5}
+.clarity-overview-figure figcaption strong{font-size:10px;color:var(--ink)}
+.clarity-overview-figure figcaption a,.clarity-signal-grid .evidence-figure figcaption a{color:var(--accent-dark);font-weight:650;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.clarity-signal-grid .evidence-figure img{height:auto;max-height:300px;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--paper)}
+.clarity-signal-grid .evidence-figure figcaption a{display:inline-block;margin-top:3px}
+@media(max-width:680px){.clarity-overview-figure{margin:14px 0}.clarity-overview-figure figcaption{font-size:9px}.clarity-signal-grid .evidence-figure img{max-height:300px}}
