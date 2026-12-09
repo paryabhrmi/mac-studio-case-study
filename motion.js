@@ -30,6 +30,8 @@
     root.style.setProperty("--hero-visual-shift", (-18 * openingProgress).toFixed(2) + "px");
     root.style.setProperty("--hero-visual-scale", (1 - openingProgress * 0.055).toFixed(4));
     root.style.setProperty("--hero-visual-opacity", clamp(1 - openingProgress * 0.7, 0.24, 1).toFixed(4));
+    root.style.setProperty("--meta-opacity", clamp(1 - openingProgress * 1.65, 0, 1).toFixed(4));
+    root.style.setProperty("--meta-shift", (openingProgress * 12).toFixed(2) + "px");
     root.style.setProperty("--stats-opacity", clamp((openingProgress - 0.48) * 2.05, 0, 1).toFixed(4));
     root.style.setProperty("--stats-shift", ((1 - openingProgress) * 34).toFixed(2) + "px");
 
