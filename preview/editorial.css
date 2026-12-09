@@ -1680,3 +1680,37 @@ body{line-height:1.55}
 @media(prefers-reduced-motion:reduce){
   .hero-v6 .hero-link,.hero-v6 .hero-link span{transition:none!important}
 }
+
+
+/* Hero v7 — restore scale and balance to the Mac Studio product image */
+.hero-v6 .hero-product-figure{
+  width:min(700px,78vw)!important;
+  margin-top:6px!important;
+}
+.hero-v6 .hero-product-figure img{
+  width:100%!important;
+  height:auto!important;
+  max-height:296px!important;
+  object-fit:contain!important;
+}
+@media(max-width:980px){
+  .hero-v6 .hero-product-figure{
+    width:min(660px,86vw)!important;
+    margin-top:8px!important;
+  }
+  .hero-v6 .hero-product-figure img{max-height:280px!important}
+}
+@media(max-width:760px){
+  .hero-v6 .hero-product-figure{
+    width:min(560px,94vw)!important;
+    margin-top:8px!important;
+  }
+  .hero-v6 .hero-product-figure img{max-height:240px!important}
+}
+@media(max-width:420px){
+  .hero-v6 .hero-product-figure{
+    width:100%!important;
+    margin-top:6px!important;
+  }
+  .hero-v6 .hero-product-figure img{max-height:190px!important}
+}
