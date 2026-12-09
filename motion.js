@@ -46,6 +46,7 @@
 
   window.addEventListener("scroll", requestUpdate, { passive: true });
   window.addEventListener("resize", requestUpdate, { passive: true });
+  window.addEventListener("load", requestUpdate, { once: true });
   reducedMotion.addEventListener?.("change", requestUpdate);
 
   const revealTargets = document.querySelectorAll([
