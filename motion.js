@@ -14,8 +14,11 @@
   const updateScrollState = () => {
     frame = 0;
 
+    const openingMotionEnabled = Boolean(sequence && !reducedMotion.matches && window.innerWidth > 760);
+    root.classList.toggle("opening-motion", openingMotionEnabled);
+
     let openingProgress = 0;
-    if (sequence && !reducedMotion.matches && window.innerWidth > 760) {
+    if (openingMotionEnabled) {
       const distance = sequence.offsetHeight - window.innerHeight;
       openingProgress = distance > 0
         ? clamp(-sequence.getBoundingClientRect().top / distance, 0, 1)
