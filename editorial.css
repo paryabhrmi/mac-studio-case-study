@@ -26,8 +26,8 @@
   --hero-visual-shift:0px;
   --hero-visual-scale:1;
   --hero-visual-opacity:1;
-  --stats-opacity:0;
-  --stats-shift:34px;
+  --stats-opacity:1;
+  --stats-shift:0px;
   --ease:cubic-bezier(.2,.7,.2,1);
   font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   color:var(--ink);
@@ -111,17 +111,26 @@ h1{max-width:13ch;margin:0;font-size:clamp(3.25rem,5.25vw,5.35rem);font-weight:6
 .project-meta dt{margin:0 0 5px;color:var(--subtle);font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
 .project-meta dd{margin:0;font-size:12px;font-weight:500;letter-spacing:-.015em}
 .stat-band.container{
-  position:absolute;
+  position:relative;
   z-index:3;
-  left:50%;
-  bottom:clamp(28px,7vh,72px);
+  left:auto;
+  bottom:auto;
   width:min(var(--max-width),calc(100% - var(--gutter) - var(--gutter)));
-  margin:0;
+  margin:0 auto;
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
   border-top:1px solid #d0d0d6;
   border-bottom:1px solid #d0d0d6;
   background:rgba(245,245,247,.94);
+  opacity:1;
+  transform:none;
+  pointer-events:auto;
+}
+.opening-motion .stat-band.container{
+  position:absolute;
+  left:50%;
+  bottom:clamp(28px,7vh,72px);
+  margin:0;
   opacity:var(--stats-opacity);
   transform:translate(-50%,var(--stats-shift));
   pointer-events:none;
