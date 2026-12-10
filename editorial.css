@@ -541,3 +541,13 @@ tbody th{color:var(--ink);font-weight:650}tbody td{color:#5b5b63}
 .inventory-track{height:10px;background:#d2d2d7;border-radius:99px;overflow:hidden;margin-top:18px}
 .inventory-track span{display:block;width:20%;height:100%;background:var(--accent);border-radius:99px}
 @media(max-width:760px){.evidence-notes{grid-template-columns:1fr}}
+
+/* Mac Studio-inspired performance chart accents */
+:root{--performance-gradient:linear-gradient(100deg,#0071e3 0%,#6554e8 55%,#a855d9 100%);--performance-cool:linear-gradient(100deg,#0071e3,#18b8cb)}
+.ev-bar i{background:var(--performance-gradient)}
+.ev-bar:nth-of-type(3) i{background:var(--performance-cool)}
+.inventory-track span{background:var(--performance-gradient)}
+.scroll-bars .bar-track span{background:var(--performance-cool)}
+.inventory-track{height:14px;background:#d9d9df}
+.inventory-counts>div:first-child strong{color:#315bd6}
+.ev-events .ev-highlight{background:linear-gradient(110deg,#e5f2ff,#f0e9ff);color:#3545a0}
