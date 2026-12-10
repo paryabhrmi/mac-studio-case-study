@@ -43,9 +43,9 @@ img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{fo
 .hero-v6 .hero-link span{font-size:1.45em;font-weight:400;line-height:.8;transform:translateY(-1px);transition:transform .18s ease}
 .hero-v6 .hero-link:hover{color:var(--accent)}
 .hero-v6 .hero-link:hover span{transform:translate(3px,-1px)}
-.hero-v6 .hero-product-figure{position:relative;isolation:isolate;display:grid;place-items:center;width:min(880px,84vw);margin:clamp(20px,2.4vw,34px) auto 0;padding:0;overflow:visible;background:transparent;line-height:0}
+.hero-v6 .hero-product-figure{position:relative;isolation:isolate;display:grid;place-items:center;width:min(840px,82vw);margin:clamp(20px,2.4vw,34px) auto 0;padding:0;overflow:visible;background:transparent;line-height:0}
 .hero-v6 .hero-product-figure:before{content:"";position:absolute;z-index:-1;inset:16% 8% 2%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(245,245,247,.95),rgba(245,245,247,.48) 48%,rgba(255,255,255,0) 76%);filter:blur(12px)}
-.hero-v6 .hero-product-figure img{display:block;width:100%;height:auto;max-height:350px;margin:0 auto;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent;box-shadow:none;filter:none;mix-blend-mode:normal;transform:none}
+.hero-v6 .hero-product-figure img{display:block;width:100%;height:auto;max-height:330px;margin:0 auto;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent;box-shadow:none;filter:none;mix-blend-mode:normal;transform:none}
 
 /* Evidence snapshot */
 .stat-band.container{position:relative;left:auto;bottom:auto;width:min(1160px,calc(100% - var(--gutter)*2));margin:clamp(8px,1.4vw,18px) auto 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none}
@@ -70,6 +70,10 @@ h1,h2,blockquote{font-family:var(--serif)}
 .note-label,.field-label{margin:0 0 8px;color:var(--muted);font-size:9px;font-weight:680;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
 .subheading{margin:38px 0 14px;color:var(--ink);font-size:22px;font-weight:650;letter-spacing:-.045em}
 .quiet-note{margin-top:22px;padding:0 0 0 15px;border:0;border-left:2px solid var(--line);border-radius:0;background:transparent;color:var(--muted);font-size:12px;line-height:1.72}
+
+.chapter-content>p.quiet-note{margin-top:20px;color:var(--muted);font-size:12px;line-height:1.72}
+.chapter-content>p.quiet-note strong{color:var(--ink);font-weight:650}
+.instrumentation p.quiet-note{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.7}
 .chapter-content code{padding:2px 5px;border-radius:4px;background:var(--surface);color:var(--ink-soft);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em}
 
 /* Journey */
