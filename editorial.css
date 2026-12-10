@@ -494,3 +494,15 @@ tbody th{color:var(--ink);font-weight:650}tbody td{color:#5b5b63}
  .mobile-related-grid article{padding:6px 3px}
  .mobile-related-grid img{height:36px}
 }
+
+/* Editorial cleanup: whitespace separates content; retain functional control and table boundaries. */
+.chapter,.finding,.evidence-note,.research-summary article,.measurement-grid article,.instrumentation,.recommendation-lane,.recommendation-lane+.recommendation-lane,.recommendation-lane:first-child,.decision-steps>div,.site-footer{border-top:0}
+.stat-band.container,.journey{border-top:0;border-bottom:0}
+.stat-item,.stat-item:nth-child(n),.journey li{border-right:0;border-bottom:0}
+.quiet-note,.clarity-period,.ai-boundaries{border-left:0;padding-left:0}
+.ai-boundaries{padding:18px 20px}
+.clarity-evidence-board{border:0}
+.clarity-overview-figure,.clarity-signal-grid .evidence-figure,.inventory-visual{border:0}
+.finding+.finding{margin-top:20px}
+.primary-metric small{border-top:0;padding-top:0}
+.recommendation-lanes{row-gap:16px}
