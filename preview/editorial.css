@@ -205,8 +205,8 @@ tbody th{color:var(--ink);font-weight:650}tbody td{color:#5b5b63}
 .mobile-proof-figure{width:100%;max-width:430px;margin:0;padding:0;border:0;background:transparent}
 .mobile-proof figcaption{padding:11px 2px 0;color:var(--muted);font-size:10px;line-height:1.55}
 .mobile-proof-copy{max-width:540px}
-.mobile-proof h3{max-width:16ch;margin:0;color:var(--ink);font-size:clamp(26px,3vw,36px);font-weight:660;line-height:1.08;letter-spacing:-.06em}
-.mobile-proof p:not(.note-label){max-width:58ch;margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.75}
+.mobile-proof-copy h3{max-width:16ch;margin:0;color:var(--ink);font-size:clamp(26px,3vw,36px);font-weight:660;line-height:1.08;letter-spacing:-.06em}
+.mobile-proof-copy p:not(.note-label){max-width:58ch;margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.75}
 .configuration-comparison{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);align-items:start;gap:clamp(24px,4vw,52px);margin-top:58px;padding-top:0;border-top:0}
 .comparison-intro h3{max-width:15ch;margin:0;color:var(--ink);font-size:clamp(25px,2.8vw,34px);font-weight:660;line-height:1.1;letter-spacing:-.055em}
 .comparison-intro p:last-child{margin:11px 0 0;color:var(--muted);font-size:12px;line-height:1.7}
