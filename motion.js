@@ -5,16 +5,13 @@
   progressBar.setAttribute("aria-hidden", "true");
   document.body.prepend(progressBar);
 
-  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
   let frame = 0;
-
   const updateReadingProgress = () => {
     frame = 0;
     const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-    const progress = scrollable > 0 ? clamp(window.scrollY / scrollable, 0, 1) : 0;
+    const progress = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
     progressBar.style.transform = "scaleX(" + progress.toFixed(4) + ")";
   };
-
   const requestUpdate = () => {
     if (!frame) frame = window.requestAnimationFrame(updateReadingProgress);
   };
@@ -35,6 +32,7 @@
     ".research-table-wrap",
     ".priority-table",
     ".decision-rule",
+    ".recommendation-model",
     ".prototype-frame-wrap",
     ".mobile-proof",
     ".configuration-comparison",
@@ -52,11 +50,11 @@
         entry.target.classList.add("is-visible");
         currentObserver.unobserve(entry.target);
       });
-    }, { threshold: 0.12, rootMargin: "0px 0px -7% 0px" });
+    }, { threshold: 0.08, rootMargin: "0px 0px -5% 0px" });
 
     revealTargets.forEach((element, index) => {
       element.classList.add("js-reveal");
-      element.style.transitionDelay = (index % 3) * 70 + "ms";
+      element.style.transitionDelay = (index % 2) * 55 + "ms";
       observer.observe(element);
     });
   }
